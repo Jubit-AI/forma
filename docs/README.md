@@ -48,6 +48,7 @@ flowchart LR
 | Look up MCP tool schemas, JS/TS/Edge API, and HTTP endpoints | [Reference: MCP, JS/TS, and HTTP APIs](reference/apis.md) |
 | Understand why Forma uses polyhedral invariants and strict budgets | [Explanation: Why Forma exists](explanation/why-forma.md) |
 | Understand the 6-crate workspace and transactional kernel | [Explanation: Architecture](explanation/architecture.md) |
+| Apply geometric contracts (`requires`/`ensures`) and `{cue, lesson, evidence}` loops | [Explanation: Harnessing & geometric contracts](explanation/harness-and-contracts.md) |
 
 ## Agent entry points
 
